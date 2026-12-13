@@ -1,0 +1,27 @@
+'area: paginator':
+  - changed-files:
+      - any-glob-to-any-file: ['src/layout/**', 'src/render/**']
+'area: editor-ui':
+  - changed-files:
+      - any-glob-to-any-file: ['src/editor/**', 'src/site/**']
+'area: components':
+  - changed-files:
+      - any-glob-to-any-file: ['src/custom/**', 'src/studio/**', 'scripts/gen-runtime.mjs']
+'area: elements':
+  - changed-files:
+      - any-glob-to-any-file: ['src/elements/**', 'src/model/runs.ts']
+'area: file-format':
+  - changed-files:
+      - any-glob-to-any-file: ['src/model/**']
+'area: google-drive':
+  - changed-files:
+      - any-glob-to-any-file: ['src/drive/**', 'docs/google-drive.md']
+'area: ai-webmcp':
+  - changed-files:
+      - any-glob-to-any-file: ['src/ai/**']
+'area: build-ci':
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**', 'vite.config.*', 'tsconfig*.json', 'package.json', 'pnpm-lock.yaml']
+'documentation':
+  - changed-files:
+      - any-glob-to-any-file: ['**/*.md', 'docs/**']
